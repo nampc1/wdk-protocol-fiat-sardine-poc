@@ -1,0 +1,47 @@
+{
+  "name": "wdk-protocol-fiat-sardine-poc",
+  "version": "1.0.0-beta.1",
+  "description": "",
+  "homepage": "https://github.com/nampc1/wdk-protocol-fiat-sardine-poc#readme",
+  "bugs": {
+    "url": "https://github.com/nampc1/wdk-protocol-fiat-sardine-poc/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nampc1/wdk-protocol-fiat-sardine-poc.git"
+  },
+  "license": "Apache-2.0",
+  "author": "Tether",
+  "type": "module",
+  "main": "index.js",
+  "types": "./types",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "cross-env": "7.0.3",
+    "jest": "30.1.3",
+    "standard": "17.1.2",
+    "typescript": "5.8.3"
+  },
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "bare": "./bare.js",
+      "default": "./index.js"
+    },
+    "./package": {
+      "default": "./package.json"
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "standard": {
+    "ignore": [
+      "bare.js",
+      "tests/**/*.js"
+    ]
+  }
+}
